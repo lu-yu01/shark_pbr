@@ -1,0 +1,6 @@
+Library/*
+*.csproj
+*.sln
+*.backup
+*.unwrap
+Temp/*
