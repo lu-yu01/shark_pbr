@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.17528185, g: 0.21930076, b: 0.30161273, a: 1}
+  m_IndirectSpecularColor: {r: 0.1799408, g: 0.22529805, b: 0.3067025, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -98,7 +98,7 @@ LightmapSettings:
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
   m_LightingDataAsset: {fileID: 0}
-  m_UseShadowmask: 0
+  m_UseShadowmask: 1
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -280,13 +280,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 191807749}
-  m_LocalRotation: {x: 0.5253192, y: 0.312971, z: -0.21598487, w: 0.76120925}
+  m_LocalRotation: {x: 0.37324247, y: 0.61758304, z: -0.23921399, w: 0.64966}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 1
-  m_LocalEulerAnglesHint: {x: 69.22, y: 44.7, z: 0}
+  m_LocalEulerAnglesHint: {x: 51.3, y: 93.8, z: 13.9}
 --- !u!1 &417584530
 GameObject:
   m_ObjectHideFlags: 0
