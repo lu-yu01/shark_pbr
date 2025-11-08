@@ -62,7 +62,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Floats:
     - _ANISO_SWITCH: 0
-    - _AOStrength: 0.395
+    - _AOStrength: 0.371
     - _AlphaClip: 0
     - _Aniso: 0.304
     - _Blend: 0
